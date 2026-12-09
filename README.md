@@ -1,2 +1,3 @@
 # Pizzeria-Italiana
-pizzeria gruppo Cosco, Simone, De Fazio, Merigelli.
+
+Lavoro gruppo Cosco, Simone, Merigelli, De Fazio

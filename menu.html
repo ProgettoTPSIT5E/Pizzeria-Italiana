@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu - Pizzeria Bella Napoli</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff8ed;
+            color: #333;
+        }
+
+        header {
+            background-color: #a93226;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 35px;
+            margin: 5px;
+        }
+
+        nav {
+            background-color: #7b241c;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd28a;
+        }
+
+        .presentazione {
+            text-align: center;
+            padding: 30px;
+        }
+
+        h2 {
+            color: #a93226;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .contenitore {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .pizza {
+            background-color: white;
+            width: 250px;
+            border-radius: 12px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .pizza img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .pizza h3 {
+            color: #a93226;
+        }
+
+        .pizza p {
+            padding: 0 10px;
+        }
+
+        .prezzo {
+            color: #d35400;
+            font-size: 20px;
+            font-weight: bold;
+            padding-bottom: 15px;
+        }
+
+        table {
+            width: 70%;
+            margin: 25px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #a93226;
+            color: white;
+        }
+
+        footer {
+            background-color: #7b241c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>PIZZERIA BELLA NAPOLI</h1>
+        <p>La vera pizza italiana!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#pizze">Le pizze</a>
+        <a href="#antipasti">Antipasti</a>
+        <a href="#bevande">Bevande</a>
+        <a href="#contatti">Contatti</a>
+    </nav>
+
+    <div class="presentazione">
+        <h2>IL NOSTRO MENU</h2>
+
+        <p>
+            Scopri le nostre specialità!
+            Prepariamo ogni pizza con ingredienti
+            freschi e di qualità.
+        </p>
+    </div>
+
+    <h2 id="pizze">LE NOSTRE PIZZE</h2>
+
+    <div class="contenitore">
+
+        <div class="pizza">
+            <img src="https://files.cdn-files-a.com/uploads/8851428/2000_68dbc09902f30.jpg"
+            alt="Pizza Margherita">
+
+            <h3>Margherita</h3>
+            <p>Pomodoro, mozzarella e basilico.</p>
+            <div class="prezzo">6,00 €</div>
+        </div>
+
+        <div class="pizza">
+            <img src="https://primary.jwwb.nl/public/l/k/w/temp-hzasudmvoxhlqurjljxt/f881b40b-b26a-44a1-8227-9d2c33782007-high.png"
+            alt="Pizza Diavola">
+
+            <h3>Diavola</h3>
+            <p>Pomodoro, mozzarella e salame piccante.</p>
+            <div class="prezzo">7,50 €</div>
+        </div>
+
+        <div class="pizza">
+            <img src="https://www.recipetineats.com/tachyon/2024/05/Pizza-Capricciosa_9.jpg?resize=1200%2C1500&zoom=0.86"
+            alt="Pizza Capricciosa">
+
+            <h3>Capricciosa</h3>
+            <p>Pomodoro, mozzarella, prosciutto, funghi e olive.</p>
+            <div class="prezzo">8,00 €</div>
+        </div>
+
+        <div class="pizza">
+            <img src="https://cdn-ru6.foodpicasso.com/assets/35/77/49/cd/357749cd5eb220f5a05642477e233d8f---png_1100_1e6e0_convert.png"
+            alt="Pizza Quattro Formaggi">
+
+            <h3>Quattro Formaggi</h3>
+            <p>Mozzarella, gorgonzola, fontina e parmigiano.</p>
+            <div class="prezzo">8,50 €</div>
+        </div>
+
+    </div>
+
+    <h2 id="antipasti">ANTIPASTI</h2>
+
+    <table>
+        <tr>
+            <th>Antipasto</th>
+            <th>Prezzo</th>
+        </tr>
+
+        <tr>
+            <td>Bruschette</td>
+            <td>4,00 €</td>
+        </tr>
+
+        <tr>
+            <td>Patatine fritte</td>
+            <td>3,50 €</td>
+        </tr>
+
+        <tr>
+            <td>Arancini</td>
+            <td>4,50 €</td>
+        </tr>
+    </table>
+
+    <h2 id="bevande">BEVANDE</h2>
+
+    <table>
+        <tr>
+            <th>Bevanda</th>
+            <th>Prezzo</th>
+        </tr>
+
+        <tr>
+            <td>Acqua</td>
+            <td>2,00 €</td>
+        </tr>
+
+        <tr>
+            <td>Coca Cola</td>
+            <td>2,50 €</td>
+        </tr>
+
+        <tr>
+            <td>Fanta</td>
+            <td>2,50 €</td>
+        </tr>
+    </table>
+
+    <footer id="contatti">
+        <h3>Pizzeria Bella Napoli</h3>
+        <p>Via Roma, 10 - Italia</p>
+        <p>Telefono: 333 1234567</p>
+        <p>© 2026 Pizzeria Bella Napoli</p>
+    </footer>
+
+</body>
+</html>

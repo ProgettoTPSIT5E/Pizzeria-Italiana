@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prenotazione Tavoli - Pizzeria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🍕 Pizzeria Italiana</h1>
+        <p>Scegli il tuo tavolo in sala e prenota la tua serata</p>
+    </header>
+
+    <main class="container">
+        <!-- Sezione Mappa Sala (Interattiva solo con HTML + CSS) -->
+        <section class="sala">
+            <h2>Mappa della Sala</h2>
+            <div class="legenda">
+                <span><i class="box libero"></i> Libero</span>
+                <span><i class="box selezionato"></i> Selezionato</span>
+                <span><i class="box occupato"></i> Occupato</span>
+            </div>
+
+            <div class="griglia">
+                <!-- Tavolo 1 (Libero) -->
+                <input type="radio" name="tavolo_mappa" id="t1" class="radio-tavolo">
+                <label for="t1" class="tavolo libero">
+                    Tavolo 1<br><small>(2 posti)</small>
+                </label>
+
+                <!-- Tavolo 2 (Occupato / Disabilitato) -->
+                <input type="radio" name="tavolo_mappa" id="t2" class="radio-tavolo" disabled>
+                <label for="t2" class="tavolo occupato">
+                    Tavolo 2<br><small>(2 posti)</small>
+                </label>
+
+                <!-- Tavolo 3 (Libero) -->
+                <input type="radio" name="tavolo_mappa" id="t3" class="radio-tavolo">
+                <label for="t3" class="tavolo libero">
+                    Tavolo 3<br><small>(4 posti)</small>
+                </label>
+
+                <!-- Tavolo 4 (Libero) -->
+                <input type="radio" name="tavolo_mappa" id="t4" class="radio-tavolo">
+                <label for="t4" class="tavolo libero">
+                    Tavolo 4<br><small>(4 posti)</small>
+                </label>
+
+                <!-- Tavolo 5 (Occupato / Disabilitato) -->
+                <input type="radio" name="tavolo_mappa" id="t5" class="radio-tavolo" disabled>
+                <label for="t5" class="tavolo occupato">
+                    Tavolo 5<br><small>(6 posti)</small>
+                </label>
+
+                <!-- Tavolo 6 (Libero) -->
+                <input type="radio" name="tavolo_mappa" id="t6" class="radio-tavolo">
+                <label for="t6" class="tavolo libero">
+                    Tavolo 6<br><small>(8 posti)</small>
+                </label>
+            </div>
+        </section>
+
+        <!-- Sezione Modulo Prenotazione -->
+        <section class="form-container">
+            <h2>Prenota il tuo Tavolo</h2>
+            <form action="#" method="post">
+                <label for="tavolo-scelto">Conferma numero tavolo:</label>
+                <select id="tavolo-scelto" name="tavolo" required>
+                    <option value="">-- Seleziona il tavolo --</option>
+                    <option value="1">Tavolo 1 (2 posti)</option>
+                    <option value="3">Tavolo 3 (4 posti)</option>
+                    <option value="4">Tavolo 4 (4 posti)</option>
+                    <option value="6">Tavolo 6 (8 posti)</option>
+                </select>
+
+                <label for="nome">Nome e Cognome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Es. Marco Bianchi" required>
+
+                <label for="data">Data:</label>
+                <input type="date" id="data" name="data" required>
+
+                <label for="ora">Turno / Orario:</label>
+                <select id="ora" name="ora" required>
+                    <option value="">-- Scegli l'orario --</option>
+                    <option value="19:30">19:30 (Primo turno)</option>
+                    <option value="20:30">20:30</option>
+                    <option value="21:30">21:30 (Secondo turno)</option>
+                </select>
+
+                <label for="persone">Numero di persone:</label>
+                <input type="number" id="persone" name="persone" min="1" max="8" value="2" required>
+
+                <button type="submit">Conferma Prenotazione</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
